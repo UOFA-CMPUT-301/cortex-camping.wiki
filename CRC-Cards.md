@@ -1,4 +1,4 @@
-## User
+## Users
 
 ### User
 | Responsibility | Collaborator |
@@ -14,3 +14,16 @@
 |---|---|
 | List all the roles possible | User |
 | Knows privileges for each role | |
+
+## Campsites
+
+### Campsite
+| Responsibility | Collaborator |
+|---|---|
+| Know its name, description, tag | User |
+| Know maximum occupancy and price per night | Location |
+| Knows location and map location | Availability |
+| Keeps an optional image | Image |
+| Knows the availability schedule | Rating |
+| Knows the campsite's rating | |
+
