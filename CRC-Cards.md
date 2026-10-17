@@ -22,7 +22,7 @@
 |---|---|
 | Know its name, description, tag | User |
 | Know maximum occupancy and price per night | Location |
-| Knows location and map location | Availability |
+| Knows location and map location | AvailabilitySchedule |
 | Keeps an optional image | Image |
 | Knows the availability schedule | Rating |
 | Knows the campsite's rating | |
@@ -32,3 +32,10 @@
 |---|---|
 | Know its location | Campsite |
 | | CampsiteMap |
+
+## AvailabilitySchedule
+| Responsibility | Collaborator |
+|---|---|
+| Knows dates available | Campsite |
+| Knows dates booked | Reservation |
+| Shows a calendar view | |
