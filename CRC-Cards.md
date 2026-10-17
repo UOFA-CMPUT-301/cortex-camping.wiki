@@ -27,3 +27,8 @@
 | Knows the availability schedule | Rating |
 | Knows the campsite's rating | |
 
+### GeoLocation
+| Responsibility | Collaborator |
+|---|---|
+| Know its location | Campsite |
+| | CampsiteMap |
