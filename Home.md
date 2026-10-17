@@ -4,7 +4,7 @@
 | CCID | GitHub |
 |---|---|
 | hsb2 | FranciumReact |
-| | |
+| jacksen | jacksen-web |
 | | |
 | | |
 | | |
