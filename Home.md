@@ -6,9 +6,10 @@
 | hsb2 | FranciumReact |
 | jacksen | jacksen-web |
 | atang1 | alext-24 |
-| | |
-| | |
-| | |
+| mzong | Ninjaman5|
+| matthie2 | Tweak4141 |
+| cnc | CaseyClarke |
+| ehliang | eyja-fjalla | 
 
 ## Part 2
 
