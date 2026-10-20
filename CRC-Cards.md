@@ -77,7 +77,7 @@
 |---|---|
 | Shows where the campsite is on the map | Campsite |
 
-## Lottery and WaitingList
+## Campsite Logistics and Scheduling (Lottery, WaitingList, Reservation)
 
 ### Lottery
 | Responsibility | Collaborator |
@@ -98,8 +98,9 @@
 
 ### Reservation
 | Responsibility | Collaborator | 
-|---|---| 
-
+|---|---|
+| Shows availability of a campsite during a timeframe to Entrants and CampsiteOwner | Campsite, CampsiteOwner, Entrant, AvailabilitySchedule | 
+| Hides availability of a campsite during a timeframe to Entrants and CampsiteOwner | Campsite, CampsiteOwner, Entrant, AvailabilitySchedule | 
 
 ## PolicyNotice
 
