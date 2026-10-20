@@ -7,13 +7,13 @@
 | Keeps set of roles for user | Image |
 | Keep optional profile image | Entrant |
 | Keep user's choice for opting out of notifications | Entrant, CampsiteOwner |
-| Answer whether user has a role | |
+| Answer whether user has a role | Entrant, CampsiteOwner, Admin |
 
 ### Role
 | Responsibility | Collaborator |
 |---|---|
 | List all the roles possible | User |
-| Knows privileges for each role | |
+| Knows privileges for each role | Entrant, Admin, CampsiteOwner |
 
 ### CampsiteOwner 
 | Responsibility | Collaborator | 
@@ -36,7 +36,7 @@
 ### Admin
 | Responsibility | Collaborator |
 |---|---|
-| Administers and moderates application infrastructure |  |
+| Administers and moderates application infrastructure | Campsite, User, Notification |
 | Handles Entrant and CampsiteOwner conflicts (maybe) | CampsiteOwner, Entrant |
 
 ## QR Code
