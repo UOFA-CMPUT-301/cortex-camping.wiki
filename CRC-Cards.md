@@ -15,6 +15,14 @@
 | List all the roles possible | User |
 | Knows privileges for each role | |
 
+## QR Code
+
+### QR Code (for each campsite)
+| Responsibility | Collaborator |
+|---|---|
+| Holds a QR code of a campsite | --- | 
+| Takes the user to details of the Campsite | Campsite | 
+
 ## Campsites
 
 ### Campsite
