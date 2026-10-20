@@ -15,6 +15,26 @@
 | List all the roles possible | User |
 | Knows privileges for each role | |
 
+### CampsiteOwner 
+| Responsibility | Collaborator | 
+|---|---|
+| Owns campsite(s) | Campsite | 
+| Provides details about campsite (price, images, capacity, date, availability, square ft., amenities, places of interest, etc.) | Campsite, AvailabilitySchedule, CampsiteMap, GeoLocation | 
+| Draws entrants from waiting list | Lottery/Waiting List, Notifications | 
+
+### Entrant/Camper
+| Responsibility | Collaborator | 
+|---|---|
+| Views campsites (and maybe the owner's profile) | Campsite, CampsiteOwner |
+| Enters lotteries | Lottery, CampsiteOwner | 
+| Receives notification regarding lottery win/loss | Notification | 
+| Confirms reservation and date upon winning | Campsite, AvailabilitySchedule, Notifications | 
+
+### Admin
+| Responsibility | Collaborator |
+|---|---|
+| Administers and moderators application infrastructure |
+
 ## QR Code
 
 ### QR Code (for each campsite)
@@ -72,6 +92,9 @@
 | Adds an entrant | |
 | Removes an entrant | |
 
+### Reservation
+| Responsibility | Collaborator | 
+|---|---| 
 
 
 ## PolicyNotice
