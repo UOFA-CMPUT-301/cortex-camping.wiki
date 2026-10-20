@@ -85,7 +85,7 @@
 | Knows the campsite in the lottery | Campsite |
 | Knows waiting period for registration | WaitingList |
 | Knows the booking period | User |
-| Knows the amount of winners to pick | |
+| Knows the amount of winners to pick | CampsiteOwner |
 | Knows the winners | Entrant |
 
 ### WaitingList
@@ -116,4 +116,4 @@
 ### PolicyNotice
 | Responsibility | Collaborator |
 |---|---|
-| Shows the app policy and guidelines | |
+| Shows the app policy and guidelines | Entrant |
