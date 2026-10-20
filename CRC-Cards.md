@@ -56,12 +56,19 @@
 | Knows the amount of winners to pick | |
 | Knows the winners | |
 
+### WaitingList
+| Responsibility | Collaborator |
+|---|---|
+| Know entrants in waiting list | User |
+| Know the size of waiting list | Lottery |
+| Adds an entrant | |
+| Removes an entrant | |
 
 
 
 ## PolicyNotice
 
-### Policy
+### PolicyNotice
 | Responsibility | Collaborator |
 |---|---|
 | Shows the app policy and guidelines | |
