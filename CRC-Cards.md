@@ -82,11 +82,8 @@
 ### Lottery
 | Responsibility | Collaborator |
 |---|---|
-| Knows the campsite in the lottery | Campsite |
-| Knows waiting period for registration | WaitingList |
-| Knows the booking period | User |
-| Knows the amount of winners to pick | CampsiteOwner |
-| Knows the winners | Entrant |
+| Holds a lottery period for a CampsiteOwner's Campsite | CampsiteOwner, Campsite |
+| Holds Entrants to be picked as winners for a CampSite | Entrants, Campsite |
 
 ### WaitingList
 | Responsibility | Collaborator |
