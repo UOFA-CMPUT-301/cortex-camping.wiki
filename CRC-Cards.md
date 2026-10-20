@@ -19,21 +19,25 @@
 | Responsibility | Collaborator | 
 |---|---|
 | Owns campsite(s) | Campsite | 
-| Provides details about campsite (price, images, capacity, date, availability, square ft., amenities, places of interest, etc.) | Campsite, AvailabilitySchedule, CampsiteMap, GeoLocation | 
-| Draws entrants from waiting list | Lottery/Waiting List, Notifications | 
+| Provides details about campsite (name, location, maximum occupancy, price, rating, optional promo, rules, cancellation, availability, owner) | Campsite, AvailabilitySchedule, CampsiteMap, GeoLocation | 
+| Open and closes lottery | Lottery, Notifications | 
 
 ### Entrant/Camper
 | Responsibility | Collaborator | 
 |---|---|
-| Views campsites (and maybe the owner's profile) | Campsite, CampsiteOwner |
-| Enters lotteries | Lottery, CampsiteOwner | 
-| Receives notification regarding lottery win/loss | Notification | 
-| Confirms reservation and date upon winning | Campsite, AvailabilitySchedule, Notifications | 
+| Views campsites | Campsite, CampsiteOwner |
+| Rates campsites | Campsite | 
+| Enters waiting list | Campsite, WaitingList |  
+| Wins or loses lottery | Lottery, Notification | 
+| Signs Up for campsite upon winning lottery | Lottery |
+| Reserving/confirming dates for the campsite | AvailabilitySchedule | 
+| Can leave waiting list, lottery, reservation at any time | CampsiteOwner, Campsite, Notification | 
 
 ### Admin
 | Responsibility | Collaborator |
 |---|---|
 | Administers and moderators application infrastructure |
+| Handles Entrant and CampsiteOwner conflicts (maybe) |
 
 ## QR Code
 
