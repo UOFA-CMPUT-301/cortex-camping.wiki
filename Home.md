@@ -13,7 +13,8 @@
 
 ## Quick Links 
 [Project Main Page](https://ualberta-cmput301.github.io/general/project.html)  
-[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
+[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)  
+[CMPUT301 Live Schedule](https://docs.google.com/spreadsheets/u/2/d/110NMjz0Hw6PSFKJhDKwhT-PJ3GtgRsNuhrQZl1LiX_Y/edit)  
 
 
 ## Part 2
