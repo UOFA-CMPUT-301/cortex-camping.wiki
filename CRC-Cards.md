@@ -36,7 +36,7 @@
 ### Admin
 | Responsibility | Collaborator |
 |---|---|
-| Administers and moderators application infrastructure | Campsite, Notification |
+| Administers and moderates application infrastructure |  |
 | Handles Entrant and CampsiteOwner conflicts (maybe) | CampsiteOwner, Entrant |
 
 ## QR Code
@@ -63,7 +63,7 @@
 | Responsibility | Collaborator |
 |---|---|
 | Know its location | Campsite |
-| | CampsiteMap |
+| Display the location of the Campsite on a map in the app | CampsiteMap |
 
 ## AvailabilitySchedule
 | Responsibility | Collaborator |
