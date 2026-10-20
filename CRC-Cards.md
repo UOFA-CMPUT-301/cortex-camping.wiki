@@ -39,3 +39,8 @@
 | Knows dates available | Campsite |
 | Knows dates booked | Reservation |
 | Shows a calendar view | |
+
+## CampsiteMap
+| Responsibility | Collaborator |
+|---|---|
+| Shows where the campsite is on the map | Campsite |
