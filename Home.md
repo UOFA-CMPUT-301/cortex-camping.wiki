@@ -11,6 +11,9 @@
 | cnc | CaseyClarke |
 | ehliang | eyja-fjalla | 
 
+## Things to keep in mind
+(Project Part 3)[https://ualberta-cmput301.github.io/projects/project_part3.html] due date: November 6, 5:00PM MT
+
 ## Quick Links 
 [Project Main Page](https://ualberta-cmput301.github.io/general/project.html)  
 [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)  
