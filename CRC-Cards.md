@@ -44,3 +44,14 @@
 | Responsibility | Collaborator |
 |---|---|
 | Shows where the campsite is on the map | Campsite |
+
+## Lottery and WaitingList
+
+### Lottery
+| Responsibility | Collaborator |
+|---|---|
+| Knows the campsite in the lottery | Campsite |
+| Knows waiting period for registration | WaitingList |
+| Knows the booking period | User |
+| Knows the amount of winners to pick | |
+| Knows the winners | |
