@@ -3,10 +3,10 @@
 ### User
 | Responsibility | Collaborator |
 |---|---|
-| Keeps user's device ID, name, email, and phone number | Role |
+| Keeps user's device ID, name, email, and phone number | CampsiteOwner, Entrant |
 | Keeps set of roles for user | Image |
-| Keep optional profile image | |
-| Keep user's choice for opting out of notifications | |
+| Keep optional profile image | Entrant |
+| Keep user's choice for opting out of notifications | Entrant, CampsiteOwner |
 | Answer whether user has a role | |
 
 ### Role
