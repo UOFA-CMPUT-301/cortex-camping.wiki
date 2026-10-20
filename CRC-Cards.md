@@ -44,7 +44,7 @@
 ### QR Code (for each campsite)
 | Responsibility | Collaborator |
 |---|---|
-| Holds a QR code of a campsite | --- | 
+| Holds a QR code of a campsite | Campsite | 
 | Takes the user to details of the Campsite | Campsite | 
 
 ## Campsites
@@ -54,10 +54,10 @@
 |---|---|
 | Know its name, description, tag | User |
 | Know maximum occupancy and price per night | Location |
-| Knows location and map location | AvailabilitySchedule |
+| Knows location and map location | GeoLocation |
 | Keeps an optional image | Image |
-| Knows the availability schedule | Rating |
-| Knows the campsite's rating | |
+| Knows the availability schedule | AvailabilitySchedule |
+| Knows the campsite's rating | Rating |
 
 ### GeoLocation
 | Responsibility | Collaborator |
@@ -86,21 +86,30 @@
 | Knows waiting period for registration | WaitingList |
 | Knows the booking period | User |
 | Knows the amount of winners to pick | |
-| Knows the winners | |
+| Knows the winners | Entrant |
 
 ### WaitingList
 | Responsibility | Collaborator |
 |---|---|
-| Know entrants in waiting list | User |
-| Know the size of waiting list | Lottery |
-| Adds an entrant | |
-| Removes an entrant | |
+| Has a waiting list for a CampsiteOwner's Campsite | CampsiteOwner, Campsite | 
+| Know entrants in waiting list | User, Campsite |
+| Know the size of waiting list | Lottery, Campsite |
+| Adds an entrant | Entrant, Campsite |
+| Removes an entrant | Entrant, Campsite |
 
 ### Reservation
 | Responsibility | Collaborator | 
 |---|---|
 | Shows availability of a campsite during a timeframe to Entrants and CampsiteOwner | Campsite, CampsiteOwner, Entrant, AvailabilitySchedule | 
 | Hides availability of a campsite during a timeframe to Entrants and CampsiteOwner | Campsite, CampsiteOwner, Entrant, AvailabilitySchedule | 
+
+## Notifications
+
+### Notification
+| Responsibility | Collaborator | 
+|---|---|
+| Provides the appropriate notifications to Entrants and/or CampsiteOwners | Entrant, CampsiteOwner |
+
 
 ## PolicyNotice
 
