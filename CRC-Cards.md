@@ -36,8 +36,8 @@
 ### Admin
 | Responsibility | Collaborator |
 |---|---|
-| Administers and moderators application infrastructure |
-| Handles Entrant and CampsiteOwner conflicts (maybe) |
+| Administers and moderators application infrastructure | Campsite, Notification |
+| Handles Entrant and CampsiteOwner conflicts (maybe) | CampsiteOwner, Entrant |
 
 ## QR Code
 
