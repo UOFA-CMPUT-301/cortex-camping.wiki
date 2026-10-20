@@ -55,3 +55,13 @@
 | Knows the booking period | User |
 | Knows the amount of winners to pick | |
 | Knows the winners | |
+
+
+
+
+## PolicyNotice
+
+### Policy
+| Responsibility | Collaborator |
+|---|---|
+| Shows the app policy and guidelines | |
