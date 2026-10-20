@@ -20,6 +20,5 @@
 ## Part 2
 
 - [[CRC Cards]]
-- [[UI Mockups]]
-- [[Storyboard Sequences]]
+- [[UI Mockups and Storyboards]]
 - [Product Backlog](https://github.com/UOFA-CMPUT-301/cortex-camping/projects)
