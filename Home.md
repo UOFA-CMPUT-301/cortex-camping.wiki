@@ -28,3 +28,4 @@
 
 
 ## Part 3
+- [UML Diagram](https://raw.githubusercontent.com/UOFA-CMPUT-301/cortex-camping/refs/heads/main/doc/design/cortex-camping-uml.png)
