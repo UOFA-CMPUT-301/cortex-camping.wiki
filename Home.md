@@ -42,9 +42,9 @@
 2. [Repo](https://github.com/UOFA-CMPUT-301/cortex-camping)
 3. [KDocs](https://uofa-cmput-301.github.io/cortex-camping/)
 4. [Test Directory](https://github.com/UOFA-CMPUT-301/cortex-camping/tree/main/app/src/test/java/com/example/cortex_camping)
-5. [UML Diagram](THIS LINK) REPLACE THIS LINK
+5. [UML Diagram](https://raw.githubusercontent.com/UOFA-CMPUT-301/cortex-camping/refs/heads/main/doc/design/final_part/UML.pdf)
 6. [Project Board](https://github.com/UOFA-CMPUT-301/cortex-camping/projects)
-7. [UI Mockups and Storyboards](THIS LINK) REPLACE THIS LINK
+7. [UI Mockups and Storyboards](https://github.com/UOFA-CMPUT-301/cortex-camping/tree/main/doc/design/final_part)
 8. N/A
 9. No deliverable for this task
 10. No deliverable for this task
